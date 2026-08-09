@@ -4,7 +4,7 @@
 **Customer Churn Analysis — SQLite + Python (Pandas, Seaborn, Matplotlib)**
 
 ## Objective
-To analyze customer, subscription, and support-ticket data from a SQLite database in order to:
+To analyze customer, subscription, and support-ticket data from a SQLite database to:
 - Measure overall customer churn and retention rates
 - Identify which customer segments (plan type, contract type, acquisition/subscription source, state) churn the most
 - Quantify revenue at risk from churned customers
@@ -56,6 +56,3 @@ Basic-plan subscribers, referral-acquired customers, and customers who escalate 
 ├── README.md
 └── requirements.txt
 ```
-
-## Note on Deliverables
-This README, the requirements file, and the report were generated directly from the analysis and outputs already present in `Churn_Analysis.ipynb` and `customer_churn.db`, plus the three dashboard/chart screenshots supplied. No Power BI (`.pbix`) file was included in the uploaded materials, so it was not used as a source for this report — if you'd like the report or README to also reflect a Power BI dashboard, please upload the `.pbix` file (or export its visuals) and it can be incorporated.
